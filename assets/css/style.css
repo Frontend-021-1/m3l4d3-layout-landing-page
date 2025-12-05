@@ -46,27 +46,18 @@ main {
   text-align: center;
   display: flex;
   align-items: stretch;
+  gap: 40px;
+  flex-wrap: wrap;
 }
 
 .services .column {
   /* display: inline-block; */
   border: 1px solid black;
-  width: calc(100% / 3);
+  /* width: calc(100% / 3); */
+  /* flex basis: cada item intentará ser de al menos 300px de ancho */
+  /* flex grow: 1 significa que pueden crecer para ocupar espacio disponible en la fila */
+  flex: 1 1 300px;
 }
-
-/* // Medium devices (tablets, 768px and up)
-@media (min-width: 768px) {
-  .services .column {
-    width: calc(100% / 2);
-  }
-}
-
-/* // Large devices (desktops, 992px and up) */
-/* @media (min-width: 992px) {
-  .services .column {
-    width: calc(100% / 3);
-  }
-}  */
 
 footer {
   background-color: black;
